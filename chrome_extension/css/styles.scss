@@ -755,6 +755,21 @@ body {
   display: flex !important;
 }
 
+// Las filas que Steam o Augmented Steam ocultan tienen que seguir ocultas a pesar del display: flex !important de arriba
+.search_results.hide_ignored .search_result_row.ds_ignored,
+.search_results.hide_ignored .search_result_row.ds_excluded_by_preferences,
+.search_results.hide_owned .search_result_row.ds_owned,
+.search_results.hide_wishlist .search_result_row.ds_wishlist,
+.search_results.cart .search_result_row.ds_incart,
+.search_results.ea .search_result_row.es_early_access,
+.search_results.mixed .search_result_row.as-hide-mixed,
+.search_results.negative .search_result_row.as-hide-negative,
+.search_results.reviews-score .search_result_row.as-reviews-score,
+.search_results .search_result_row.as-reviews-count,
+.search_results .search_result_row.as-discount-percent {
+  display: none !important;
+}
+
 .search_price_discount_combined {
   .discount_final_price {
     width: max-content;
